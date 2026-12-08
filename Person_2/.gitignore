@@ -1,0 +1,27 @@
+# Python / Jupyter
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Zip archives (may contain raw data)
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Raw data, generated logs, tables, nets and figures: student-level or generated, so not in git.
+# Only each folder's README.md is tracked.
+preprocessing/data/*
+!preprocessing/data/README.md
+preprocessing/logs/*
+!preprocessing/logs/README.md
+results/tables/*
+!results/tables/README.md
+results/nets/*
+!results/nets/README.md
+results/figures/*
+!results/figures/README.md
