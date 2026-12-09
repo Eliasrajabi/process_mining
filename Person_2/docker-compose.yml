@@ -1,0 +1,8 @@
+services:
+  pipeline:
+    build: .
+    volumes:
+      - ./preprocessing/data:/app/preprocessing/data:ro
+      - ./preprocessing/logs:/app/preprocessing/logs
+      # Mounted over /app/results, so the notebook is read from the host folder.
+      - ./results:/app/results

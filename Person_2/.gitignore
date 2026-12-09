@@ -25,3 +25,5 @@ results/nets/*
 !results/nets/README.md
 results/figures/*
 !results/figures/README.md
+# Generated HTML report (rq2_results.html)
+results/*.html

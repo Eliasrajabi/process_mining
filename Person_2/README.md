@@ -4,11 +4,21 @@ Inductive Miner and Heuristics Miner (pm4py) on the Softwareteknologi ing.prof.b
 semesters 1–2, the 10 plan courses. Several noise thresholds, one table with fitness, precision, generalization and
 simplicity.
 
+## Quick start (Docker)
+
+1. Put `dtu_enriched_dansk.csv` in `preprocessing/data/`.
+2. From `Person_2/`, run `docker compose up --build`. It takes about 5–10 minutes; the first build downloads packages.
+3. Open `results/rq2_results.html` (charts, the final table, nets). All tables are in `results/tables/`; the `.md`
+   files are readable in any text editor or on GitHub.
+
+Without Docker, follow "Rerun" below.
+
 ## Layout
 
 ```
 Person_2/
 ├── README.md, requirements.txt, .gitignore
+├── run_all.sh, Dockerfile, docker-compose.yml   one-command pipeline (see "Quick start" and "Rerun")
 ├── preprocessing/           HOW THE RESULTS ARE MADE
 │   ├── scripts/             the pipeline (see "Rerun" below)
 │   ├── data/                raw source data (not in the repo)
@@ -33,6 +43,9 @@ Person_2/
 
 Run from `Person_2/`. Needs `preprocessing/data/dtu_enriched_dansk.csv` and the packages in `requirements.txt`.
 Graphviz is needed for the net images.
+
+One-command local alternative: `bash run_all.sh` from `Person_2/` runs the steps below in this order and writes
+`results/rq2_results.html`. The Docker route above does the same inside a container.
 
 ```
 python preprocessing/scripts/two_semester_plans.py   # log selection: E17-18 / E19-20 / merged (+ shared helpers and paths)

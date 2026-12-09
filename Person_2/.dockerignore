@@ -1,0 +1,11 @@
+# Data and outputs come in through volumes (docker-compose.yml), never baked into the image.
+preprocessing/data/
+preprocessing/logs/
+results/tables/
+results/nets/
+results/figures/
+results/*.html
+.venv
+__pycache__
+.ipynb_checkpoints
+.git
